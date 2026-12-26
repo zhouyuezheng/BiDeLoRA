@@ -1,0 +1,58 @@
+{
+  "datasets": {
+    "Ltest": {
+      "categories": ["ship"],
+      "rows": [
+        {
+          "id": "example_levir_01",
+          "path": "Ltest/example_levir_01.png",
+          "width": 512,
+          "height": 512,
+          "gt": [
+            {"category": "ship", "bbox": [96.25, 180, 115.75, 192.5]}
+          ]
+        },
+        {
+          "id": "example_levir_02",
+          "path": "Ltest/example_levir_02.png",
+          "width": 512,
+          "height": 512,
+          "gt": []
+        }
+      ]
+    },
+    "ShipRS": {
+      "categories": ["ship"],
+      "rows": [
+        {
+          "id": "example_shiprs_01",
+          "path": "ShipRS/example_shiprs_01.bmp",
+          "width": 930,
+          "height": 930,
+          "gt": [
+            {"category": "ship", "bbox": [40, 100, 160, 152]},
+            {"category": "ship", "bbox": [520, 365, 592, 508]}
+          ]
+        }
+      ]
+    },
+    "SDS": {
+      "categories": ["swimmer", "boat", "jetski", "life saving appliance", "buoy"],
+      "rows": [
+        {
+          "id": "example_sds_01",
+          "path": "SDS/example_sds_01.jpg",
+          "width": 1920,
+          "height": 1080,
+          "gt": [
+            {"category": "swimmer", "bbox": [810, 470, 833, 508]},
+            {"category": "boat", "bbox": [438, 320, 621, 404]},
+            {"category": "jetski", "bbox": [995, 535, 1065, 582]},
+            {"category": "life saving appliance", "bbox": [861, 480, 880, 502]},
+            {"category": "buoy", "bbox": [1395, 276, 1422, 312]}
+          ]
+        }
+      ]
+    }
+  }
+}
