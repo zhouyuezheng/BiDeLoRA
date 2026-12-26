@@ -1,0 +1,73 @@
+{
+  "model": "tencent/WeVisOne-VL-4B",
+  "revision": "6b44a45873b4bbc7dca383922504430dc60eca23",
+  "inference_code_revision": "9a6bcd85404505df0d05cfb5d97512ccacf35dee",
+  "training": {
+    "examples_per_epoch": 2320,
+    "rank": 8,
+    "dropout": 0.05,
+    "microbatch": 4,
+    "gradient_accumulation": 4,
+    "checkpoint_step": 435,
+    "epochs": 3,
+    "schedule_steps": 870,
+    "base_lr": 0.001,
+    "warmup_ratio": 0.03,
+    "warmup_steps": 27,
+    "schedule": "cosine",
+    "adamw_betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "clip_grad_norm": 1,
+    "autocast": "bfloat16",
+    "filenames_sha256": "31090910fefdc97477d6e1b61704ef5532bf18d89c907fda9393ffaf6189fdd2"
+  },
+  "evaluation": {
+    "strength": 0.5,
+    "max_new_tokens": 4096,
+    "temperature": 0,
+    "repetition_penalty": 1.05,
+    "test": {
+      "Ltest": 788,
+      "ShipRS": 687,
+      "SDS": 1547
+    },
+    "metric": "standard NWD target-level micro F1 per domain; arithmetic mean of three domains",
+    "scales": {
+      "Ltest": {
+        "ship": 22.087941798477296
+      },
+      "ShipRS": {
+        "ship": 147.09393999417304
+      },
+      "SDS": {
+        "swimmer": 45.51789701918328,
+        "boat": 132.33230125745303,
+        "jetski": 79.54579656718158,
+        "life saving appliance": 28.897973254373827,
+        "buoy": 57.70524056448775
+      }
+    }
+  },
+  "method": {
+    "primary": "DeLoRA",
+    "boundary_init": 15,
+    "auxiliary_rank": 8,
+    "auxiliary_scale": 1,
+    "auxiliary_lr": 0.001,
+    "rho": 0.05
+  },
+  "model_files": {
+    "chat_template.jinja": 5292,
+    "config.json": 1664,
+    "generation_config.json": 228,
+    "mask_decoder.pt": 38534741,
+    "model.safetensors": 9661250408,
+    "processor_config.json": 1191,
+    "tokenizer.json": 11607393,
+    "tokenizer_config.json": 424
+  }
+}
