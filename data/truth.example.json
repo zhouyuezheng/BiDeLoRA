@@ -1,0 +1,16 @@
+{
+  "train": {
+    "example_train_01.png": {
+      "gt_boxes": [[240, 120, 272, 136]]
+    },
+    "example_train_02.png": {
+      "gt_boxes": [
+        [310.25, 45.5, 327.75, 68],
+        [84, 250, 108, 264]
+      ]
+    },
+    "example_train_03.png": {
+      "gt_boxes": []
+    }
+  }
+}
